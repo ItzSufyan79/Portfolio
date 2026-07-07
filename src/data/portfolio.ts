@@ -2,14 +2,14 @@ export const personalInfo = {
   name: "Sufyan",
   headline: "I build at the intersection of AI/ML, offensive security, and UI/UX design.",
   subhead: "CSE (AI/ML) Student @ JG University '28 · Developer · Designer",
-  email: "sufyan@example.com", // Update with your actual email
+  email: "sufyanbahauddin12@gmail.com",
   location: "Ahmedabad, Gujarat, India",
   availability: "Open to opportunities",
   socials: {
     github: "https://github.com/ItzSufyan79",
-    instagram: "https://instagram.com/codeblitz",
-    linkedin: "https://linkedin.com/in/sufyanbd", // Update if needed
-    twitter: "https://x.com/sufyanbd", // Update if needed
+    instagram: "https://www.instagram.com/sufyan.exe_/",
+    linkedin: "https://www.linkedin.com/in/sufyan-bahauddin/",
+    twitter: "https://x.com/_SUFYAN_79_",
   },
 }
 

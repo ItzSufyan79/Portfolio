@@ -25,7 +25,7 @@ export function CustomCursor() {
       cursorX += (mouseX - cursorX) * 0.1
       cursorY += (mouseY - cursorY) * 0.1
 
-      cursor.style.transform = `translate(${cursorX - 12}px, ${cursorY - 12}px)`
+      cursor.style.transform = `translate(${cursorX - 16}px, ${cursorY - 16}px)`
       dot.style.transform = `translate(${mouseX - 2}px, ${mouseY - 2}px)`
 
       requestAnimationFrame(frame)
@@ -41,12 +41,21 @@ export function CustomCursor() {
     <>
       <div
         ref={cursorRef}
-        className="fixed top-0 left-0 w-6 h-6 border border-accent/40 rounded-full pointer-events-none z-[99999] hidden md:block"
-        style={{ transition: "none" }}
+        className="fixed top-0 left-0 w-8 h-8 rounded-full pointer-events-none z-[99999] hidden md:block"
+        style={{
+          border: "1px solid var(--accent)",
+          opacity: 0.5,
+          boxShadow: "0 0 12px 2px var(--accent), 0 0 40px 8px var(--accent)",
+          transition: "none",
+        }}
       />
       <div
         ref={dotRef}
-        className="fixed top-0 left-0 w-1 h-1 bg-accent rounded-full pointer-events-none z-[99999] hidden md:block"
+        className="fixed top-0 left-0 w-1.5 h-1.5 rounded-full pointer-events-none z-[99999] hidden md:block"
+        style={{
+          backgroundColor: "var(--accent)",
+          boxShadow: "0 0 6px 2px var(--accent)",
+        }}
       />
     </>
   )

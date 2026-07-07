@@ -12,6 +12,7 @@
   --font-display: "Clash Display", sans-serif;
   --font-aktura: "Aktura", serif;
   --font-new-title: "Chillax", sans-serif;
+  --font-body: "Melodrama", serif;
   --color-border: var(--border);
   --color-muted-foreground: var(--muted-foreground);
   --color-muted: var(--muted);
@@ -119,6 +120,9 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  p {
+    font-family: var(--font-body);
   }
   html {
     @apply font-sans;

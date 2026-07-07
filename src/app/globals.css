@@ -12,7 +12,6 @@
   --font-display: "Clash Display", sans-serif;
   --font-aktura: "Aktura", serif;
   --font-new-title: "Chillax", sans-serif;
-  --font-body: "Outfit", sans-serif;
   --color-border: var(--border);
   --color-muted-foreground: var(--muted-foreground);
   --color-muted: var(--muted);
@@ -114,9 +113,37 @@
   --sidebar-ring: #8a6678;
 }
 
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+.dark::view-transition-old(root) {
+  z-index: 9999;
+}
+
+.dark::view-transition-new(root) {
+  z-index: 1;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
+  }
+  html {
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+  html, body, section, div, header, footer, nav, main, aside, article {
+    transition: background-color 0.35s ease, border-color 0.35s ease;
   }
   body {
     @apply bg-background text-foreground;

@@ -14,6 +14,7 @@ import { Testimonial } from "@/components/testimonial"
 import { Process } from "@/components/process"
 import { AiDemo } from "@/components/ai-demo"
 import { AiChat } from "@/components/ai-chat"
+import { ParallaxDepth } from "@/components/parallax-depth"
 
 export default function Home() {
   return (
@@ -25,9 +26,15 @@ export default function Home() {
         <StatusBar />
         <Achievements />
         <SectionDivider index={0} />
-        <Skills />
+        <section id="skills" className="relative">
+          <ParallaxDepth sectionId="skills" />
+          <Skills />
+        </section>
         <SectionDivider index={1} />
-        <Principles />
+        <section id="principles" className="relative">
+          <ParallaxDepth sectionId="principles" />
+          <Principles />
+        </section>
         <Testimonial />
         <SectionDivider index={2} />
         <div id="work">

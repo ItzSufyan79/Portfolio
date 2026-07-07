@@ -1,0 +1,12 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="8" fill="#1a0a14"/>
+  <rect x="40" y="40" width="720" height="520" rx="4" stroke="#7C5CFC" stroke-width="1" fill="none" opacity="0.3"/>
+  <rect x="150" y="180" width="500" height="240" rx="0" fill="#7C5CFC" opacity="0.05"/>
+  <line x1="150" y1="300" x2="650" y2="300" stroke="#7C5CFC" stroke-width="0.5" opacity="0.2"/>
+  <line x1="400" y1="180" x2="400" y2="420" stroke="#7C5CFC" stroke-width="0.5" opacity="0.2"/>
+  <circle cx="240" cy="240" r="30" fill="none" stroke="#7C5CFC" stroke-width="1" opacity="0.3"/>
+  <circle cx="560" cy="360" r="30" fill="none" stroke="#7C5CFC" stroke-width="1" opacity="0.3"/>
+  <rect x="200" y="200" width="400" height="200" rx="8" stroke="#7C5CFC" stroke-width="1" fill="none" opacity="0.15"/>
+  <text x="400" y="320" text-anchor="middle" fill="#7C5CFC" font-size="64" font-family="serif" opacity="0.5">02</text>
+  <text x="400" y="480" text-anchor="middle" fill="#7C5CFC" font-size="14" font-family="monospace" opacity="0.4" letter-spacing="4">TRUST BRIDGE</text>
+</svg>

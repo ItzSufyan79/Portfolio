@@ -1,0 +1,14 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="8" fill="#1a0a14"/>
+  <rect x="40" y="40" width="720" height="520" rx="4" stroke="#FF6B35" stroke-width="1" fill="none" opacity="0.3"/>
+  <rect x="140" y="160" width="120" height="80" rx="4" fill="none" stroke="#FF6B35" stroke-width="1" opacity="0.4"/>
+  <rect x="340" y="160" width="120" height="80" rx="4" fill="none" stroke="#FF6B35" stroke-width="1" opacity="0.3"/>
+  <rect x="540" y="160" width="120" height="80" rx="4" fill="none" stroke="#FF6B35" stroke-width="1" opacity="0.25"/>
+  <rect x="240" y="320" width="120" height="80" rx="4" fill="none" stroke="#FF6B35" stroke-width="1" opacity="0.35"/>
+  <rect x="440" y="320" width="120" height="80" rx="4" fill="none" stroke="#FF6B35" stroke-width="1" opacity="0.3"/>
+  <line x1="260" y1="240" x2="300" y2="320" stroke="#FF6B35" stroke-width="0.5" opacity="0.2"/>
+  <line x1="460" y1="240" x2="420" y2="320" stroke="#FF6B35" stroke-width="0.5" opacity="0.2"/>
+  <line x1="600" y1="240" x2="500" y2="320" stroke="#FF6B35" stroke-width="0.5" opacity="0.2"/>
+  <text x="400" y="460" text-anchor="middle" fill="#FF6B35" font-size="64" font-family="serif" opacity="0.5">04</text>
+  <text x="400" y="520" text-anchor="middle" fill="#FF6B35" font-size="14" font-family="monospace" opacity="0.4" letter-spacing="4">MYTHOLOGY LAB</text>
+</svg>

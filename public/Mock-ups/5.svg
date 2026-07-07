@@ -1,0 +1,13 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="8" fill="#1a0a14"/>
+  <rect x="40" y="40" width="720" height="520" rx="4" stroke="#E54B4B" stroke-width="1" fill="none" opacity="0.3"/>
+  <circle cx="300" cy="280" r="80" fill="#E54B4B" opacity="0.06"/>
+  <circle cx="500" cy="280" r="80" fill="#E54B4B" opacity="0.06"/>
+  <circle cx="400" cy="280" r="50" fill="#E54B4B" opacity="0.1"/>
+  <line x1="300" y1="200" x2="400" y2="280" stroke="#E54B4B" stroke-width="0.5" opacity="0.15"/>
+  <line x1="500" y1="200" x2="400" y2="280" stroke="#E54B4B" stroke-width="0.5" opacity="0.15"/>
+  <line x1="300" y1="360" x2="400" y2="280" stroke="#E54B4B" stroke-width="0.5" opacity="0.15"/>
+  <line x1="500" y1="360" x2="400" y2="280" stroke="#E54B4B" stroke-width="0.5" opacity="0.15"/>
+  <text x="400" y="460" text-anchor="middle" fill="#E54B4B" font-size="64" font-family="serif" opacity="0.5">05</text>
+  <text x="400" y="520" text-anchor="middle" fill="#E54B4B" font-size="14" font-family="monospace" opacity="0.4" letter-spacing="4">CODEBLITZ</text>
+</svg>

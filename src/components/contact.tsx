@@ -93,7 +93,7 @@ export function Contact() {
         >
           <Magnetic strength={0.2}>
             <a
-              href="#"
+              href="/cv"
               className="group inline-flex items-center gap-2 px-6 py-3 bg-accent text-accent-foreground text-sm font-mono tracking-wider uppercase rounded-full hover:opacity-90 transition-all"
               data-hover
             >

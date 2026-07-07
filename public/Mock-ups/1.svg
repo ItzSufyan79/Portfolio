@@ -1,0 +1,13 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="8" fill="#1a0a14"/>
+  <rect x="40" y="40" width="720" height="520" rx="4" stroke="#FF3E66" stroke-width="1" fill="none" opacity="0.3"/>
+  <circle cx="400" cy="300" r="120" fill="#FF3E66" opacity="0.1"/>
+  <circle cx="400" cy="300" r="80" fill="#FF3E66" opacity="0.15"/>
+  <circle cx="400" cy="300" r="40" fill="#FF3E66" opacity="0.25"/>
+  <path d="M200 400 L400 150 L600 400 Z" stroke="#FF3E66" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M250 400 L400 200 L550 400 Z" stroke="#FF3E66" stroke-width="1" fill="none" opacity="0.2"/>
+  <rect x="100" y="450" width="200" height="3" rx="1.5" fill="#FF3E66" opacity="0.3"/>
+  <rect x="500" y="450" width="200" height="3" rx="1.5" fill="#FF3E66" opacity="0.3"/>
+  <text x="400" y="320" text-anchor="middle" fill="#FF3E66" font-size="64" font-family="serif" opacity="0.5">01</text>
+  <text x="400" y="480" text-anchor="middle" fill="#FF3E66" font-size="14" font-family="monospace" opacity="0.4" letter-spacing="4">THE ICARUS FORGE</text>
+</svg>

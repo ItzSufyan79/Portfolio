@@ -1,0 +1,13 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" rx="8" fill="#1a0a14"/>
+  <rect x="40" y="40" width="720" height="520" rx="4" stroke="#00D4AA" stroke-width="1" fill="none" opacity="0.3"/>
+  <circle cx="300" cy="250" r="100" fill="#00D4AA" opacity="0.04"/>
+  <circle cx="300" cy="250" r="70" fill="#00D4AA" opacity="0.06"/>
+  <circle cx="300" cy="250" r="40" fill="#00D4AA" opacity="0.1"/>
+  <path d="M480 180 Q550 250 520 320 Q490 390 450 420" stroke="#00D4AA" stroke-width="2" fill="none" opacity="0.3"/>
+  <path d="M500 200 Q570 260 540 330" stroke="#00D4AA" stroke-width="1" fill="none" opacity="0.15"/>
+  <rect x="100" y="450" width="100" height="3" rx="1.5" fill="#00D4AA" opacity="0.3"/>
+  <rect x="600" y="450" width="100" height="3" rx="1.5" fill="#00D4AA" opacity="0.3"/>
+  <text x="400" y="320" text-anchor="middle" fill="#00D4AA" font-size="64" font-family="serif" opacity="0.5">03</text>
+  <text x="400" y="480" text-anchor="middle" fill="#00D4AA" font-size="14" font-family="monospace" opacity="0.4" letter-spacing="4">BONE FRACTURE DETECTION</text>
+</svg>

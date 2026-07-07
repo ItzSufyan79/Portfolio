@@ -5,11 +5,13 @@ import { useEffect, useRef } from "react"
 export function CustomCursor() {
   const cursorRef = useRef<HTMLDivElement>(null)
   const dotRef = useRef<HTMLDivElement>(null)
+  const ambianceRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const cursor = cursorRef.current
     const dot = dotRef.current
-    if (!cursor || !dot) return
+    const ambiance = ambianceRef.current
+    if (!cursor || !dot || !ambiance) return
 
     let mouseX = 0
     let mouseY = 0
@@ -25,8 +27,9 @@ export function CustomCursor() {
       cursorX += (mouseX - cursorX) * 0.1
       cursorY += (mouseY - cursorY) * 0.1
 
-      cursor.style.transform = `translate(${cursorX - 16}px, ${cursorY - 16}px)`
+      cursor.style.transform = `translate(${cursorX - 12}px, ${cursorY - 12}px)`
       dot.style.transform = `translate(${mouseX - 2}px, ${mouseY - 2}px)`
+      ambiance.style.transform = `translate(${mouseX - 300}px, ${mouseY - 300}px)`
 
       requestAnimationFrame(frame)
     }
@@ -41,20 +44,22 @@ export function CustomCursor() {
     <>
       <div
         ref={cursorRef}
-        className="fixed top-0 left-0 w-8 h-8 rounded-full pointer-events-none z-[99999] hidden md:block"
-        style={{
-          border: "1px solid var(--accent)",
-          opacity: 0.5,
-          boxShadow: "0 0 12px 2px var(--accent), 0 0 40px 8px var(--accent)",
-          transition: "none",
-        }}
+        className="fixed top-0 left-0 w-6 h-6 border border-accent/40 rounded-full pointer-events-none z-[99999] hidden md:block"
+        style={{ transition: "none" }}
       />
       <div
         ref={dotRef}
-        className="fixed top-0 left-0 w-1.5 h-1.5 rounded-full pointer-events-none z-[99999] hidden md:block"
+        className="fixed top-0 left-0 w-1 h-1 bg-accent rounded-full pointer-events-none z-[99999] hidden md:block"
+      />
+      <div
+        ref={ambianceRef}
+        className="fixed top-0 left-0 pointer-events-none z-[99998] hidden md:block"
         style={{
-          backgroundColor: "var(--accent)",
-          boxShadow: "0 0 6px 2px var(--accent)",
+          width: 600,
+          height: 600,
+          borderRadius: "50%",
+          background: "radial-gradient(circle, var(--accent) 0%, transparent 70%)",
+          opacity: 0.12,
         }}
       />
     </>

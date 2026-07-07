@@ -44,7 +44,7 @@ export function Hero() {
       const rect = el.getBoundingClientRect()
       const x = (e.clientX - rect.left - rect.width / 2) / rect.width
       const y = (e.clientY - rect.top - rect.height / 2) / rect.height
-      el.style.transform = `perspective(1200px) rotateY(${x * 3}deg) rotateX(${y * -2}deg)`
+      el.style.transform = `perspective(800px) rotateY(${x * 8}deg) rotateX(${y * -5}deg)`
     }
 
     const onLeave = () => {

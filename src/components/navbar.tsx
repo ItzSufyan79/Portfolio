@@ -8,7 +8,6 @@ import { Magnetic } from "@/components/magnetic"
 const navLinks = [
   { label: "Work", href: "#work" },
   { label: "Experience", href: "#experience" },
-  { label: "Captions", href: "/tools/auto-captions" },
   { label: "CV", href: "/cv" },
   { label: "Connect", href: "#contact" },
 ]

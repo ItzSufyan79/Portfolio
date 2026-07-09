@@ -168,6 +168,22 @@ export const projects: Project[] = [
     links: { demo: "https://goodieboxstore.online" },
     highlights: ["End-to-end e-commerce", "Order fulfillment", "Digital marketing"],
   },
+  {
+    title: "Auto Captions",
+    slug: "auto-captions",
+    desc: "Upload a video and get AI-generated captions burned directly into the frames — ready for Instagram. Powered by Groq Whisper and FFmpeg WASM.",
+    longDesc: "A browser-based tool that transcribes videos using Groq's Whisper API and burns the subtitles into the video frames using FFmpeg WASM — no server-side processing needed. Upload a video, get captions generated, and download the captioned file directly from the browser.",
+    tags: ["React", "Next.js", "FFmpeg WASM", "Groq", "Whisper"],
+    category: "AI/ML · Web",
+    accent: "#00D4AA",
+    icon: "captions",
+    image: "/Mock-ups/7.svg",
+    links: {
+      github: "https://github.com/ItzSufyan79/auto-captions",
+      demo: "https://auto-captions-six.vercel.app",
+    },
+    highlights: ["Client-side AI transcription", "Browser-based video processing", "No server-side dependencies"],
+  },
 ]
 
 export const experience = [

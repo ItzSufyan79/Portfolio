@@ -180,7 +180,7 @@ export const projects: Project[] = [
     image: "/Mock-ups/7.svg",
     links: {
       github: "https://github.com/ItzSufyan79/auto-captions",
-      demo: "https://auto-captions-six.vercel.app",
+      demo: "https://null-route.vercel.app",
     },
     highlights: ["Client-side AI transcription", "Browser-based video processing", "No server-side dependencies"],
   },
